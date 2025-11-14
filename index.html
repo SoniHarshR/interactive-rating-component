@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Interactive rating component</title>
+
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+	<!-- Load fonts before css because we are using fonts in our .css files -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+		rel="stylesheet">
+
+	<!-- Load the CSS files first load the global css than load component specific css -->
+	<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+	<main>
+		<section class="rating-container">
+			<div class="rating-star-container">
+				<img src="./assets/images/icon-star.svg" alt="">
+			</div>
+			<div class="rating-description-container">
+				<h2>How did we do?</h2>
+				<p>Please let us know how we did with your support request. All feedback is appreciated to help us improve
+					our
+					offering!</p>
+			</div>
+			<div class="rating-points-container">
+				<button class="rating-1">1</button>
+				<button class="rating-2">2</button>
+				<button class="rating-3">3</button>
+				<button class="rating-4">4</button>
+				<button class="rating-5">5</button>
+			</div>
+			<button class="rating-submit-container">Submit</button>
+		</section>
+		<section class="rating-thank-you-container">
+			<div class="rating-thank-you-img">
+				<img src="./assets/images/illustration-thank-you.svg" alt="">
+				<div class="rating-result">
+					You selected <span id="rating-result"></span> out of 5
+				</div>
+			</div>
+			<div class="rating-description">
+				<h3>Thank you!</h3>
+				<p>We appreciate you taking the time to give a rating. If you ever need more support, don't hesitate to get
+					in
+					touch!</p>
+			</div>
+		</section>
+	</main>
+	<!-- After the whole DOM render import the internal script files because we are using DOM elements in the script files -->
+	<script src="./assets/js/main.js"></script>
+</body>
+
+</html>
